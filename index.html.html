@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pancasila Ceria - SMP Muhammadiyah 2 Depok</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap');
+        body { font-family: 'Fredoka', sans-serif; background: #f0fdf4; }
+        .tab-content { display: none; }
+        .active { display: block; }
+    </style>
+</head>
+<body class="min-h-screen p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden">
+        <header class="bg-emerald-500 p-6 text-white text-center">
+            <h1 class="text-3xl font-bold">Pancasila Dasar Negaraku</h1>
+            <p>SMP Muhammadiyah 2 Depok - Kelas 8</p>
+        </header>
+
+        <nav class="flex flex-wrap justify-center gap-2 p-4 bg-emerald-50">
+            <button onclick="showTab('tujuan')" class="px-4 py-2 bg-yellow-400 rounded-full hover:bg-yellow-500 font-semibold">Tujuan</button>
+            <button onclick="showTab('materi')" class="px-4 py-2 bg-blue-400 text-white rounded-full hover:bg-blue-500 font-semibold">Materi</button>
+            <button onclick="showTab('simulasi')" class="px-4 py-2 bg-pink-400 text-white rounded-full hover:bg-pink-500 font-semibold">Simulasi</button>
+            <button onclick="showTab('kuis')" class="px-4 py-2 bg-purple-400 text-white rounded-full hover:bg-purple-500 font-semibold">Kuis</button>
+        </nav>
+
+        <main id="content" class="p-8">
+            <div id="tujuan" class="tab-content active">
+                <h2 class="text-2xl font-bold mb-4 text-emerald-600">Tujuan Pembelajaran</h2>
+                <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                    <li>Memahami Pancasila sebagai dasar negara.</li>
+                    <li>Mengidentifikasi contoh pengamalan sila Pancasila di lingkungan keluarga.</li>
+                    <li>Membangun sikap disiplin dan bertanggung jawab di rumah.</li>
+                </ul>
+            </div>
+
+            <div id="materi" class="tab-content">
+                <h2 class="text-2xl font-bold mb-4 text-blue-600">Materi: Pancasila di Rumah</h2>
+                <div class="prose max-w-none text-gray-700">
+                    <p>Pancasila bukan hanya untuk dihafal, tapi diterapkan! Di keluarga, contohnya:</p>
+                    <ul class="space-y-2">
+                        <li><strong>Sila 1:</strong> Beribadah bersama keluarga.</li>
+                        <li><strong>Sila 2:</strong> Membantu orang tua membersihkan rumah.</li>
+                        <li><strong>Sila 3:</strong> Menjaga kerukunan antar anggota keluarga.</li>
+                        <li><strong>Sila 4:</strong> Musyawarah saat menentukan tujuan liburan keluarga.</li>
+                        <li><strong>Sila 5:</strong> Bersikap adil dalam berbagi makanan atau tugas rumah.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="simulasi" class="tab-content">
+                <h2 class="text-2xl font-bold mb-4 text-pink-600">Simulasi: "Aksi Pancasila"</h2>
+                <div class="h-48 bg-pink-100 flex items-center justify-center rounded-xl border-2 border-dashed border-pink-300">
+                    <p class="text-pink-600 text-center px-4">Klik tombol di bawah untuk simulasi perilaku!</p>
+                </div>
+                <button onclick="alert('Simulasi: Kamu sedang membantu Ibu mencuci piring. Itu adalah pengamalan Sila ke-2!')" class="mt-4 w-full bg-pink-500 text-white py-3 rounded-lg">Coba Aksi!</button>
+            </div>
+
+            <div id="kuis" class="tab-content">
+                <h2 class="text-2xl font-bold mb-4 text-purple-600">Kuis Seru (5 Soal)</h2>
+                <div id="kuis-container" class="space-y-6">
+                    <div>
+                        <p class="font-bold">1. Berdoa sebelum makan adalah pengamalan sila ke... (Pilihan Ganda)</p>
+                        <button class="bg-gray-200 p-2 m-1 rounded">Sila 1</button>
+                        <button class="bg-gray-200 p-2 m-1 rounded">Sila 2</button>
+                    </div>
+                    <div>
+                        <p class="font-bold">2. Menjodohkan: Sila 3 (Persatuan) dengan aksi...</p>
+                        <div class="flex gap-2">
+                            <div class="bg-purple-100 p-2 rounded">Rukun dengan kakak</div>
+                            <div class="bg-purple-100 p-2 rounded">Menabung</div>
+                        </div>
+                    </div>
+                    <!-- Tambahkan soal lainnya -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
